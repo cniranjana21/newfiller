@@ -2,3 +2,4 @@ streamlit
 pymupdf
 openpyxl
 rapidfuzz
+pdfplumber
